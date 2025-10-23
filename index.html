@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Favorite Psychopath Movies</title>
+  <style>
+    :root {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #1a1a1a 0%, #000 100%);
+      color: #f5f5f5;
+      margin: 0;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+
+    body {
+font-family: 'Poppins', sans-serif;
+  background: url('aiaiai.png') no-repeat center center fixed; /* tambahkan ini */
+  background-size: cover; /* agar gambar menyesuaikan layar */
+  color: #f5f5f5;
+  margin: 0;
+  padding: 30px;
+  overflow-x: hidden;
+ }
+
+    h1 {
+      text-align: center;
+      color: #ff2e2e;
+      text-shadow: 0 0 15px #ff2e2e;
+      margin-bottom: 50px;
+      letter-spacing: 2px;
+      font-size: 2.2rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      justify-items: center;
+    }
+
+    .card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.15);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      cursor: pointer;
+    }
+
+    .card img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 20px;
+      transition: all 0.4s ease;
+      display: block;
+    }
+
+    .card:hover img {
+      filter: brightness(0.5) blur(2px);
+      transform: scale(1.05);
+    }
+
+    .overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      opacity: 0;
+      background: rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      transition: opacity 0.4s ease;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .card:hover .overlay {
+      opacity: 1;
+    }
+
+    .overlay h3 {
+      color: #fff;
+      font-size: 1.1rem;
+      margin: 0 0 10px 0;
+      text-shadow: 0 0 10px rgba(255, 46, 46, 0.8);
+    }
+
+    .overlay p {
+      color: #ccc;
+      font-size: 0.85rem;
+      line-height: 1.4;
+      max-width: 230px;
+      margin: 0 auto 12px;
+    }
+
+    .watch-btn {
+      background: rgba(255, 46, 46, 0.9);
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 10px 20px;
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(4px);
+    }
+
+    .watch-btn:hover {
+      background: #ff5555;
+      transform: translateY(-2px);
+      box-shadow: 0 0 15px rgba(255, 46, 46, 0.8);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 70px;
+      color: #888;
+      font-size: 0.9rem;
+    }
+
+    footer span {
+      color: #ff2e2e;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 1.8rem; }
+      .card img { height: 320px; }
+      .overlay p { font-size: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My Favorite Psychopath Movies</h1>
+
+  <div class="gallery">
+
+    <!-- Silence of the Lambs -->
+    <div class="card">
+      <img src="The_Silence_of_the_Lambs.jpeg" alt="The Silence of the Lambs">
+      <div class="overlay">
+        <h3>The Silence of the Lambs (1991)</h3>
+        <p>FBI muda bekerja sama dengan Hannibal Lecter untuk menangkap pembunuh berantai lain.</p>
+        <a href="https://www.youtube.com/watch?v=W6Mm8Sbe__o" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <!-- Fear Street Trilogy -->
+    <div class="card">
+      <img src="fear_street_part_one.jpeg" alt="Fear Street 1994">
+      <div class="overlay">
+        <h3>Fear Street: Part One (1994)</h3>
+        <p>Remaja Shadyside berjuang melawan kutukan berdarah yang menghantui kota mereka.</p>
+        <a href="https://youtu.be/UyUuzCGblqc?si=4gmqYFpMI4Hw4lWn" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Fear_street_part_two.png" alt="Fear Street 1978">
+      <div class="overlay">
+        <h3>Fear Street: Part Two (1978)</h3>
+        <p>Musim panas berubah jadi mimpi buruk di Camp Nightwing saat kutukan kembali hidup.</p>
+        <a href="https://youtu.be/eR2KSY1fipo?si=KU5Igikss4BARfVJ" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Fear_street_part_three.png" alt="Fear Street 1666">
+      <div class="overlay">
+        <h3>Fear Street: Part Three (1666)</h3>
+        <p>Kisah asal kutukan Sarah Fier terungkap — dan nasib Shadyside dipertaruhkan.</p>
+        <a href="https://youtu.be/dj3CXY8rKuY?si=mR_4hwjYQ7EByEnf" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <!-- SCREAM SERIES -->
+    <div class="card">
+      <img src="scream1.png" alt="Scream 1996">
+      <div class="overlay">
+        <h3>Scream (1996)</h3>
+        <p>Sidney Prescott diburu Ghostface di kota Woodsboro yang kelam dan penuh misteri.</p>
+        <a href="https://www.youtube.com/watch?v=AWm_mkbdpCA" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="scream2.png" alt="Scream 2">
+      <div class="overlay">
+        <h3>Scream 2 (1997)</h3>
+        <p>Ghostface kembali memburu Sidney di kampus, meneror kehidupan barunya.</p>
+        <a href="https://youtu.be/beToTslH17s?si=wqFdgFrCp2U-nZkB" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="scream3.png" alt="Scream 3">
+      <div class="overlay">
+        <h3>Scream 3 (2000)</h3>
+        <p>Hollywood membuat film dari kisah Sidney — tapi teror Ghostface jadi nyata lagi.</p>
+        <a href="https://youtu.be/bYi-rmHfrP8?si=wBbqFrhPVuyM55CF" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="scream4.png" alt="Scream 4">
+      <div class="overlay">
+        <h3>Scream 4 (2011)</h3>
+        <p>Sidney kembali ke Woodsboro, tapi teror Ghostface belum berakhir.</p>
+        <a href="https://youtu.be/IaCvEwm3SXs?si=yxUiUyRCWFcbhcNF" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="scream5.png" alt="Scream 5">
+      <div class="overlay">
+        <h3>Scream (2022)</h3>
+        <p>Ghostface kembali — generasi baru, darah baru, teror lama yang hidup kembali.</p>
+        <a href="https://www.youtube.com/watch?v=beToTslH17s" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="screamVI.png" alt="Scream VI">
+      <div class="overlay">
+        <h3>Scream VI (2023)</h3>
+        <p>Sidney dan kawan-kawan pindah ke New York, tapi Ghostface tidak pernah pergi.</p>
+        <a href="https://www.youtube.com/watch?v=h74AXqw4Opc" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="scream7.png" alt="Scream VII">
+      <div class="overlay">
+        <h3>Scream VII (2025)</h3>
+        <p>Kisah baru Ghostface segera hadir — siap untuk bab paling mematikan.</p>
+        <a href="#" class="watch-btn">🎬 Coming Soon</a>
+      </div>
+    </div>
+
+    <!-- IT (2017) -->
+    <div class="card">
+      <img src="IT.png" alt="IT 2017">
+      <div class="overlay">
+        <h3>IT (2017)</h3>
+        <p>Ketika anak-anak di kota Derry menghilang, sekelompok anak harus menghadapi badut iblis Pennywise yang menyeramkan.</p>
+        <a href="https://www.youtube.com/watch?v=xKJmEC5ieOk" target="_blank" class="watch-btn">🎬 Watch Trailer</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>Created by feni ramadhani| 2025</p>
+  </footer>
+
+</body>
+</html>
